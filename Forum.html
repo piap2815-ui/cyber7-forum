@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cyber-7 Forum</title>
+  <link rel="stylesheet" href="Forum.css" />
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="logo-area">
+      <div class="logo-mark">C7</div>
+      <div class="logo-text">
+        <h1>Cyber-7</h1>
+        <span>Community Forum</span>
+      </div>
+    </div>
+
+    <nav class="main-nav">
+      <a href="Dasbord.html">Home</a>
+      <a href="#" class="active">Forums</a>
+      <a href="#">What's New</a>
+      <a href="#">Members</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="admin-btn" id="openAdminPanel">Admin Panel</button>
+      <a href="https://discord.gg/9wy6c8T9Kv" target="_blank" class="login-link">Discord</a>
+    </div>
+  </header>
+
+  <main class="forum-wrapper">
+    <section class="quick-bar">
+      <button class="quick-link">New posts</button>
+      <button class="quick-link">Search forums</button>
+    </section>
+
+    <section class="forum-header-box">
+      <div class="breadcrumbs">
+        <span>Home</span>
+        <span>›</span>
+        <span>Forums</span>
+        <span>›</span>
+        <span class="current">Game Section</span>
+      </div>
+
+      <div class="forum-title-row">
+        <h2>Server #1 | DE</h2>
+        <button class="create-thread-btn" id="openThreadModal">+ Neues Thema</button>
+      </div>
+    </section>
+
+    <section class="forum-list">
+
+      <a href="#rulesSection" class="forum-row" data-target="rulesSection">
+        <div class="row-left">
+          <div class="row-icon">📘</div>
+          <div class="row-info">
+            <div class="row-title-line">
+              <h3>Server-Regeln</h3>
+              <span class="new-badge">NEW</span>
+            </div>
+            <p>Wichtige Regeln und offizielle Informationen</p>
+          </div>
+        </div>
+
+        <div class="row-stats">
+          <div><strong>5</strong><span>Threads</span></div>
+          <div><strong>5</strong><span>Messages</span></div>
+        </div>
+
+        <div class="row-lastpost">
+          <span class="post-tag important">Important</span>
+          <h4>Allgemeine Regeln</h4>
+          <p>Heute · Ben Legacy</p>
+        </div>
+      </a>
+
+      <a href="#reportsSection" class="forum-row" data-target="reportsSection">
+        <div class="row-left">
+          <div class="row-icon">⚠️</div>
+          <div class="row-info">
+            <div class="row-title-line">
+              <h3>Beschwerden</h3>
+              <span class="new-badge">NEW</span>
+            </div>
+            <p>Meldungen, Reports und Beschwerden</p>
+          </div>
+        </div>
+
+        <div class="row-stats">
+          <div><strong>5</strong><span>Threads</span></div>
+          <div><strong>7</strong><span>Messages</span></div>
+        </div>
+
+        <div class="row-lastpost">
+          <span class="post-tag important">Important</span>
+          <h4>Regeln zur Einreichung</h4>
+          <p>Heute · Ben Legacy</p>
+        </div>
+      </a>
+
+      <a href="#applicationsSection" class="forum-row" data-target="applicationsSection">
+        <div class="row-left">
+          <div class="row-icon">📝</div>
+          <div class="row-info">
+            <div class="row-title-line">
+              <h3>Bewerbungen</h3>
+              <span class="new-badge">NEW</span>
+            </div>
+            <p>Bewerbungen für Teams, Fraktionen und mehr</p>
+          </div>
+        </div>
+
+        <div class="row-stats">
+          <div><strong>25</strong><span>Threads</span></div>
+          <div><strong>78</strong><span>Messages</span></div>
+        </div>
+
+        <div class="row-lastpost">
+          <span class="post-tag rejected">Rejected</span>
+          <h4>Kami Supreme | Bewerbung</h4>
+          <p>30 Minuten · Max Tutuh</p>
+        </div>
+      </a>
+
+      <a href="#bioSection" class="forum-row" data-target="bioSection">
+        <div class="row-left">
+          <div class="row-icon">🎭</div>
+          <div class="row-info">
+            <div class="row-title-line">
+              <h3>Role Play Biografien</h3>
+              <span class="new-badge">NEW</span>
+            </div>
+            <p>Biografien, Charaktere und Hintergrundgeschichten</p>
+          </div>
+        </div>
+
+        <div class="row-stats">
+          <div><strong>4</strong><span>Threads</span></div>
+          <div><strong>10</strong><span>Messages</span></div>
+        </div>
+
+        <div class="row-lastpost">
+          <span class="post-tag important">Important</span>
+          <h4>Vorlagen / Korruption / Tra...</h4>
+          <p>Heute · Ben Legacy</p>
+        </div>
+      </a>
+
+      <a href="#ghettoSection" class="forum-row" data-target="ghettoSection">
+        <div class="row-left">
+          <div class="row-icon">🏙️</div>
+          <div class="row-info">
+            <div class="row-title-line">
+              <h3>Ghetto</h3>
+            </div>
+            <p>Street, Gangs und Unterwelt</p>
+          </div>
+        </div>
+
+        <div class="row-stats">
+          <div><strong>0</strong><span>Threads</span></div>
+          <div><strong>0</strong><span>Messages</span></div>
+        </div>
+
+        <div class="row-lastpost">
+          <h4>None</h4>
+          <p>Noch kein Beitrag</p>
+        </div>
+      </a>
+    </section>
+
+    <section class="section-box active-section" id="rulesSection">
+      <div class="section-head">
+        <h3>Server-Regeln</h3>
+        <button class="section-action-btn" onclick="openThreadWithCategory('Server-Regeln')">+ Thread</button>
+      </div>
+      <div class="thread-cards" id="rulesThreads"></div>
+    </section>
+
+    <section class="section-box" id="reportsSection">
+      <div class="section-head">
+        <h3>Beschwerden</h3>
+        <button class="section-action-btn" onclick="openThreadWithCategory('Beschwerden')">+ Thread</button>
+      </div>
+      <div class="thread-cards" id="reportsThreads"></div>
+    </section>
+
+    <section class="section-box" id="applicationsSection">
+      <div class="section-head">
+        <h3>Bewerbungen</h3>
+        <button class="section-action-btn" onclick="openThreadWithCategory('Bewerbungen')">+ Thread</button>
+      </div>
+      <div class="thread-cards" id="applicationsThreads"></div>
+    </section>
+
+    <section class="section-box" id="bioSection">
+      <div class="section-head">
+        <h3>Role Play Biografien</h3>
+        <button class="section-action-btn" onclick="openThreadWithCategory('Role Play Biografien')">+ Thread</button>
+      </div>
+      <div class="thread-cards" id="bioThreads"></div>
+    </section>
+
+    <section class="section-box" id="ghettoSection">
+      <div class="section-head">
+        <h3>Ghetto</h3>
+        <button class="section-action-btn" onclick="openThreadWithCategory('Ghetto')">+ Thread</button>
+      </div>
+      <div class="thread-cards" id="ghettoThreads"></div>
+    </section>
+  </main>
+
+  <!-- THREAD MODAL -->
+  <div class="modal-overlay" id="threadModal">
+    <div class="modal-box">
+      <button class="close-modal" id="closeThreadModal">&times;</button>
+      <p class="modal-label" id="threadModalLabel">NEUES THEMA</p>
+      <h3 id="threadModalTitle">Thread erstellen</h3>
+
+      <form id="threadForm">
+        <input type="hidden" id="editId" />
+
+        <label for="threadCategory">Bereich</label>
+        <select id="threadCategory" required>
+          <option value="Server-Regeln">Server-Regeln</option>
+          <option value="Beschwerden">Beschwerden</option>
+          <option value="Bewerbungen">Bewerbungen</option>
+          <option value="Role Play Biografien">Role Play Biografien</option>
+          <option value="Ghetto">Ghetto</option>
+        </select>
+
+        <label for="threadStatus">Status</label>
+        <select id="threadStatus" required>
+          <option value="Offen">Offen</option>
+          <option value="Angenommen">Angenommen</option>
+          <option value="Abgelehnt">Abgelehnt</option>
+          <option value="In Bearbeitung">In Bearbeitung</option>
+        </select>
+
+        <label for="threadAuthor">Autor</label>
+        <input type="text" id="threadAuthor" placeholder="z. B. Admin" required />
+
+        <label for="threadTitle">Titel</label>
+        <input type="text" id="threadTitle" placeholder="Titel eingeben..." required />
+
+        <label for="threadText">Text</label>
+        <textarea id="threadText" rows="6" placeholder="Schreibe hier deinen Thread..." required></textarea>
+
+        <button type="submit" class="save-btn" id="saveThreadBtn">Thread veröffentlichen</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ADMIN PANEL -->
+  <div class="modal-overlay" id="adminModal">
+    <div class="modal-box admin-modal-box">
+      <button class="close-modal" id="closeAdminModal">&times;</button>
+      <p class="modal-label">ADMIN PANEL</p>
+      <h3>Verwaltung</h3>
+
+      <div class="admin-grid">
+        <div class="admin-card">
+          <h4>Rollen vergeben</h4>
+          <p>Mitglieder als Admin, Moderator oder Support setzen.</p>
+          <form id="roleForm">
+            <input type="text" id="memberName" placeholder="Name" required />
+            <select id="memberRole" required>
+              <option value="User">User</option>
+              <option value="Support">Support</option>
+              <option value="Moderator">Moderator</option>
+              <option value="Admin">Admin</option>
+            </select>
+            <button type="submit" class="save-btn small-btn">Speichern</button>
+          </form>
+        </div>
+
+        <div class="admin-card">
+          <h4>Schnellaktionen</h4>
+          <p>Alle gespeicherten Daten neu laden oder zurücksetzen.</p>
+          <div class="admin-actions">
+            <button class="panel-btn" id="refreshForumBtn">Neu laden</button>
+            <button class="panel-btn danger" id="resetForumBtn">Alles löschen</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="members-box">
+        <h4>Mitglieder & Rollen</h4>
+        <div id="memberList" class="member-list"></div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const defaultThreads = [
+      {
+        id: 1,
+        category: "Server-Regeln",
+        status: "Angenommen",
+        author: "Ben Legacy",
+        title: "Allgemeine Regeln",
+        text: "Hier stehen die wichtigsten allgemeinen Regeln für den Server.",
+        date: "Heute"
+      },
+      {
+        id: 2,
+        category: "Beschwerden",
+        status: "In Bearbeitung",
+        author: "Ben Legacy",
+        title: "Regeln zur Einreichung",
+        text: "So reichst du eine Beschwerde sauber und richtig ein.",
+        date: "Heute"
+      },
+      {
+        id: 3,
+        category: "Bewerbungen",
+        status: "Abgelehnt",
+        author: "Max Tutuh",
+        title: "Kami Supreme | Bewerbung",
+        text: "Dies ist eine Beispielbewerbung für den Bewerbungsbereich.",
+        date: "30 Minuten"
+      },
+      {
+        id: 4,
+        category: "Role Play Biografien",
+        status: "Angenommen",
+        author: "Ben Legacy",
+        title: "Vorlagen / Korruption / Tra...",
+        text: "Vorlagen und Hinweise zu Role Play Biografien.",
+        date: "Heute"
+      }
+    ];
+
+    const defaultMembers = [
+      { id: 1, name: "Ali", role: "Admin" },
+      { id: 2, name: "Max", role: "Moderator" },
+      { id: 3, name: "Luca", role: "Support" }
+    ];
+
+    function getThreads() {
+      const saved = localStorage.getItem("cyber7_forum_threads_style2");
+      if (saved) return JSON.parse(saved);
+      localStorage.setItem("cyber7_forum_threads_style2", JSON.stringify(defaultThreads));
+      return defaultThreads;
+    }
+
+    function saveThreads(data) {
+      localStorage.setItem("cyber7_forum_threads_style2", JSON.stringify(data));
+    }
+
+    function getMembers() {
+      const saved = localStorage.getItem("cyber7_forum_members_style2");
+      if (saved) return JSON.parse(saved);
+      localStorage.setItem("cyber7_forum_members_style2", JSON.stringify(defaultMembers));
+      return defaultMembers;
+    }
+
+    function saveMembers(data) {
+      localStorage.setItem("cyber7_forum_members_style2", JSON.stringify(data));
+    }
+
+    function escapeHtml(text) {
+      return String(text)
+        .replaceAll("&", "&amp;")
+        .replaceAll("<", "&lt;")
+        .replaceAll(">", "&gt;")
+        .replaceAll('"', "&quot;")
+        .replaceAll("'", "&#039;");
+    }
+
+    function statusClass(status) {
+      if (status === "Angenommen") return "accepted";
+      if (status === "Abgelehnt") return "rejected";
+      if (status === "In Bearbeitung") return "progress";
+      return "open";
+    }
+
+    const sectionMap = {
+      "Server-Regeln": "rulesThreads",
+      "Beschwerden": "reportsThreads",
+      "Bewerbungen": "applicationsThreads",
+      "Role Play Biografien": "bioThreads",
+      "Ghetto": "ghettoThreads"
+    };
+
+    function renderThreads() {
+      const threads = getThreads();
+
+      Object.values(sectionMap).forEach(id => {
+        document.getElementById(id).innerHTML = "";
+      });
+
+      threads.forEach(thread => {
+        const target = sectionMap[thread.category];
+        if (!target) return;
+
+        const card = document.createElement("div");
+        card.className = "thread-card";
+        card.innerHTML = `
+          <div class="thread-top">
+            <span class="status-badge ${statusClass(thread.status)}">${escapeHtml(thread.status)}</span>
+            <span class="thread-date">${escapeHtml(thread.date)}</span>
+          </div>
+          <h4>${escapeHtml(thread.title)}</h4>
+          <p class="thread-meta">von ${escapeHtml(thread.author)}</p>
+          <p class="thread-body">${escapeHtml(thread.text)}</p>
+          <div class="thread-actions">
+            <button class="mini-action edit" onclick="editThread(${thread.id})">Bearbeiten</button>
+            <button class="mini-action delete" onclick="deleteThread(${thread.id})">Löschen</button>
+            <select class="status-select" onchange="changeStatus(${thread.id}, this.value)">
+              <option value="Offen" ${thread.status === "Offen" ? "selected" : ""}>Offen</option>
+              <option value="Angenommen" ${thread.status === "Angenommen" ? "selected" : ""}>Angenommen</option>
+              <option value="Abgelehnt" ${thread.status === "Abgelehnt" ? "selected" : ""}>Abgelehnt</option>
+              <option value="In Bearbeitung" ${thread.status === "In Bearbeitung" ? "selected" : ""}>In Bearbeitung</option>
+            </select>
+          </div>
+        `;
+        document.getElementById(target).appendChild(card);
+      });
+
+      Object.values(sectionMap).forEach(id => {
+        const box = document.getElementById(id);
+        if (!box.innerHTML.trim()) {
+          box.innerHTML = `<div class="empty-box">Noch keine Threads in diesem Bereich.</div>`;
+        }
+      });
+    }
+
+    function renderMembers() {
+      const members = getMembers();
+      const memberList = document.getElementById("memberList");
+
+      memberList.innerHTML = members.map(member => `
+        <div class="member-row">
+          <div>
+            <strong>${escapeHtml(member.name)}</strong>
+            <span class="member-role">${escapeHtml(member.role)}</span>
+          </div>
+          <button class="mini-action delete" onclick="deleteMember(${member.id})">Löschen</button>
+        </div>
+      `).join("");
+    }
+
+    function openThreadModal(category = "Server-Regeln") {
+      document.getElementById("threadModal").classList.add("show");
+      document.getElementById("threadCategory").value = category;
+    }
+
+    function closeThreadModal() {
+      document.getElementById("threadModal").classList.remove("show");
+    }
+
+    function openAdminModal() {
+      document.getElementById("adminModal").classList.add("show");
+    }
+
+    function closeAdminModal() {
+      document.getElementById("adminModal").classList.remove("show");
+    }
+
+    function openThreadWithCategory(category) {
+      openThreadModal(category);
+    }
+
+    function editThread(id) {
+      const threads = getThreads();
+      const thread = threads.find(t => t.id === id);
+      if (!thread) return;
+
+      document.getElementById("editId").value = thread.id;
+      document.getElementById("threadCategory").value = thread.category;
+      document.getElementById("threadStatus").value = thread.status;
+      document.getElementById("threadAuthor").value = thread.author;
+      document.getElementById("threadTitle").value = thread.title;
+      document.getElementById("threadText").value = thread.text;
+      document.getElementById("threadModalLabel").textContent = "THREAD BEARBEITEN";
+      document.getElementById("threadModalTitle").textContent = "Thema bearbeiten";
+      document.getElementById("saveThreadBtn").textContent = "Änderungen speichern";
+
+      openThreadModal(thread.category);
+    }
+
+    function deleteThread(id) {
+      const ok = confirm("Diesen Thread wirklich löschen?");
+      if (!ok) return;
+
+      const threads = getThreads().filter(t => t.id !== id);
+      saveThreads(threads);
+      renderThreads();
+    }
+
+    function changeStatus(id, value) {
+      const threads = getThreads();
+      const index = threads.findIndex(t => t.id === id);
+      if (index === -1) return;
+
+      threads[index].status = value;
+      saveThreads(threads);
+      renderThreads();
+    }
+
+    function deleteMember(id) {
+      const ok = confirm("Mitglied löschen?");
+      if (!ok) return;
+
+      const members = getMembers().filter(m => m.id !== id);
+      saveMembers(members);
+      renderMembers();
+    }
+
+    document.getElementById("threadForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+
+      const threads = getThreads();
+      const editId = document.getElementById("editId").value;
+      const category = document.getElementById("threadCategory").value;
+      const status = document.getElementById("threadStatus").value;
+      const author = document.getElementById("threadAuthor").value.trim();
+      const title = document.getElementById("threadTitle").value.trim();
+      const text = document.getElementById("threadText").value.trim();
+
+      if (!author || !title || !text) return;
+
+      if (editId) {
+        const index = threads.findIndex(t => t.id === Number(editId));
+        if (index !== -1) {
+          threads[index].category = category;
+          threads[index].status = status;
+          threads[index].author = author;
+          threads[index].title = title;
+          threads[index].text = text;
+          threads[index].date = "Bearbeitet";
+        }
+      } else {
+        threads.unshift({
+          id: Date.now(),
+          category,
+          status,
+          author,
+          title,
+          text,
+          date: "Gerade eben"
+        });
+      }
+
+      saveThreads(threads);
+      this.reset();
+      document.getElementById("editId").value = "";
+      document.getElementById("threadModalLabel").textContent = "NEUES THEMA";
+      document.getElementById("threadModalTitle").textContent = "Thread erstellen";
+      document.getElementById("saveThreadBtn").textContent = "Thread veröffentlichen";
+      closeThreadModal();
+      renderThreads();
+    });
+
+    document.getElementById("roleForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+
+      const members = getMembers();
+      const name = document.getElementById("memberName").value.trim();
+      const role = document.getElementById("memberRole").value;
+
+      if (!name) return;
+
+      members.unshift({
+        id: Date.now(),
+        name,
+        role
+      });
+
+      saveMembers(members);
+      this.reset();
+      renderMembers();
+    });
+
+    document.getElementById("openThreadModal").addEventListener("click", () => openThreadModal());
+    document.getElementById("openAdminPanel").addEventListener("click", openAdminModal);
+    document.getElementById("closeThreadModal").addEventListener("click", closeThreadModal);
+    document.getElementById("closeAdminModal").addEventListener("click", closeAdminModal);
+
+    document.getElementById("refreshForumBtn").addEventListener("click", () => {
+      renderThreads();
+      renderMembers();
+    });
+
+    document.getElementById("resetForumBtn").addEventListener("click", () => {
+      const ok = confirm("Alles wirklich löschen?");
+      if (!ok) return;
+
+      localStorage.removeItem("cyber7_forum_threads_style2");
+      localStorage.removeItem("cyber7_forum_members_style2");
+      renderThreads();
+      renderMembers();
+    });
+
+    document.querySelectorAll(".forum-row").forEach(row => {
+      row.addEventListener("click", function (e) {
+        document.querySelectorAll(".section-box").forEach(section => {
+          section.classList.remove("active-section");
+        });
+
+        const targetId = this.dataset.target;
+        const target = document.getElementById(targetId);
+        if (target) {
+          target.classList.add("active-section");
+          target.scrollIntoView({ behavior: "smooth", block: "start" });
+        }
+      });
+    });
+
+    window.editThread = editThread;
+    window.deleteThread = deleteThread;
+    window.changeStatus = changeStatus;
+    window.deleteMember = deleteMember;
+    window.openThreadWithCategory = openThreadWithCategory;
+
+    renderThreads();
+    renderMembers();
+  </script>
+</body>
+</html>
